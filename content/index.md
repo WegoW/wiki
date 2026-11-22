@@ -72,7 +72,7 @@
 ### Sammlungen
 - [[queries/concert-collection|Konzertsammlung]] — Übersicht über besuchte Konzerte
 
-## Filme & Serien (4.041)
+## Filme & Serien (4.042)
 ### Konzert-Künstler mit Filmbeteiligung
 - [[konzerte/david-bowie|David Bowie]] — Merry Christmas Mr. Lawrence ⭐7, The Hunger ⭐6, Labyrinth ⭐7, The Prestige ⭐8
 - [[konzerte/prince|Prince]] — Purple Rain ⭐8, Under the Cherry Moon ⭐5, Graffiti Bridge ⭐6
@@ -93,7 +93,7 @@
 - [[filme/regisseure/antoine-fuqua|Antoine Fuqua]] — 11 Filme, Ø 6.18
 - [[filme/regisseure/barry-levinson|Barry Levinson]] — 15 Filme, Ø 6.13
 - [[filme/regisseure/brian-de-palma|Brian De Palma]] — 19 Filme, Ø 6.79
-- [[filme/regisseure/christopher-nolan|Christopher Nolan]] — 12 Filme, Ø 7.92
+- [[filme/regisseure/christopher-nolan|Christopher Nolan]] — 13 Filme, Ø 7.92
 - [[filme/regisseure/clint-eastwood|Clint Eastwood]] — 23 Filme, Ø 6.96
 - [[filme/regisseure/danny-boyle|Danny Boyle]] — 11 Filme, Ø 6.64
 - [[filme/regisseure/david-cronenberg|David Cronenberg]] — 10 Filme, Ø 5.90
@@ -165,6 +165,7 @@
 
 
 
+
 ### Serien-Seiten
 - [[serien/top-10|Top 10 Serien]] — Meine persönliche Bestenliste
 - [[serien/statistiken|Serien-Statistiken]] — Übersicht, Verteilung, Top-Genres
@@ -196,7 +197,7 @@
 
 ### Genres & Auswertungen
 - [[concepts/film-genres|Meine Film-Genres]] — Sehgewohnheiten nach Genre, Ø-Bewertungen und Muster
-- [[queries/film-history|Meine Film- und Serien-History]] — 4.041 bewertete Titel auf IMDb mit Statistiken, Cross-Links und Trends
+- [[queries/film-history|Meine Film- und Serien-History]] — 4.042 bewertete Titel auf IMDb mit Statistiken, Cross-Links und Trends
 
 ## Hörbücher (122)
 > Nur Autoren mit mindestens 3 Hörbüchern in der Sammlung.

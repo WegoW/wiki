@@ -2,14 +2,14 @@
 title: Christopher Nolan
 type: entity
 tags: [person, director, film, imdb]
-films_watched: 12
+films_watched: 13
 average_rating: 7.92
 ---
 # Christopher Nolan
 
 Sir Christopher Edward Nolan CBE ist ein britisch-US-amerikanischer Filmregisseur, Drehbuchautor und Filmproduzent. Nach seinem Spielfilmdebüt 1998 mit Following erhielt er 2002 für Memento erstmals eine Oscarnominierung als bester Drehbuchautor. Internationale Bekanntheit erlangte Nolan durch seine Neuinterpretation der Comicfigur Batman in der The-Dark-Knight-Trilogie. Durch diese Erfolge war es ihm möglich, für spätere Filme wie Inception, Interstellar oder Tenet mit hohen Filmbudgets zu arbeiten.
 
-## Gesehene Filme (12)
+## Gesehene Filme (13)
 
 **⌀-Bewertung:** 7.92 ★
 
@@ -17,7 +17,7 @@ Sir Christopher Edward Nolan CBE ist ein britisch-US-amerikanischer Filmregisseu
 |------|------|------|-----------|
 | 1 | *The Dark Knight* | 2008 | ⭐9 (9.1) |
 | 2 | *Memento* | 2000 | ⭐9 (8.4) |
-| 3 | *Tenet* | 2020 | ⭐8 (7.3) |
+| 3 | *Die Odyssee* | 2026 | ⭐8 (8.4) |
 
 | Rang | Schlechtester | Jahr | ⭐ (IMDb) |
 |------|---------------|------|-----------|
@@ -27,7 +27,7 @@ Sir Christopher Edward Nolan CBE ist ein britisch-US-amerikanischer Filmregisseu
 
 ### Bewertungsverteilung
 
-⭐9: 2 | ⭐8: 7 | ⭐7: 3
+⭐9: 2 | ⭐8: 8 | ⭐7: 3
 
 ### Alle Filme
 
@@ -35,6 +35,7 @@ Sir Christopher Edward Nolan CBE ist ein britisch-US-amerikanischer Filmregisseu
 |------|------|-----|--------|
 | *Memento* | 2000 | ⭐9 | Thriller, Mystery |
 | *The Dark Knight* | 2008 | ⭐9 | Krimi, Thriller |
+| *Die Odyssee* | 2026 | ⭐8 | Abenteuer, Action, Fantasy |
 | *Tenet* | 2020 | ⭐8 | Action, Science-Fiction, Thriller |
 | *Dunkirk* | 2017 | ⭐8 | Kriegsfilm, Drama, Action, Geschichte, Thriller |
 | *Interstellar* | 2014 | ⭐8 | Science-Fiction, Abenteuer |

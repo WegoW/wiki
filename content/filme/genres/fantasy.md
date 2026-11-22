@@ -2,12 +2,12 @@
 title: Fantasy
 type: entity
 tags: [genre, film, imdb]
-films_watched: 424
+films_watched: 425
 average_rating: 6.26
 ---
 # Fantasy
 
-**Filme:** 424 | **⌀ ⭐:** 6.26
+**Filme:** 425 | **⌀ ⭐:** 6.26
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|
@@ -15,4 +15,4 @@ average_rating: 6.26
 | 2 | *Avatar - Aufbruch nach Pandora* | 2009 | ⭐9 |
 | 3 | *Star Wars: Episode V - Das Imperium schlägt zurück* | 1980 | ⭐9 |
 | 4 | *Das zauberhafte Land* | 1939 | ⭐9 |
-| 5 | *Soul* | 2020 | ⭐8 |
+| 5 | *Die Odyssee* | 2026 | ⭐8 |

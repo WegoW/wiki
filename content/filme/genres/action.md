@@ -2,12 +2,12 @@
 title: Action
 type: entity
 tags: [genre, film, imdb]
-films_watched: 1167
+films_watched: 1168
 average_rating: 6.24
 ---
 # Action
 
-**Filme:** 1167 | **⌀ ⭐:** 6.24
+**Filme:** 1168 | **⌀ ⭐:** 6.24
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|
