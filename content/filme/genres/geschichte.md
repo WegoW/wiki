@@ -2,12 +2,12 @@
 title: Geschichte
 type: entity
 tags: [genre, film, imdb]
-films_watched: 177
+films_watched: 178
 average_rating: 6.49
 ---
 # Geschichte
 
-**Filme:** 177 | **⌀ ⭐:** 6.49
+**Filme:** 178 | **⌀ ⭐:** 6.49
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|
