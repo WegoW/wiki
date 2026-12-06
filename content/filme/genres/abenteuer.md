@@ -2,12 +2,12 @@
 title: Abenteuer
 type: entity
 tags: [genre, film, imdb]
-films_watched: 844
+films_watched: 845
 average_rating: 6.45
 ---
 # Abenteuer
 
-**Filme:** 844 | **⌀ ⭐:** 6.45
+**Filme:** 845 | **⌀ ⭐:** 6.45
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|

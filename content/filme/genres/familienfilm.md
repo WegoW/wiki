@@ -2,12 +2,12 @@
 title: Familienfilm
 type: entity
 tags: [genre, film, imdb]
-films_watched: 195
-average_rating: 6.36
+films_watched: 196
+average_rating: 6.37
 ---
 # Familienfilm
 
-**Filme:** 195 | **⌀ ⭐:** 6.36
+**Filme:** 196 | **⌀ ⭐:** 6.37
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|

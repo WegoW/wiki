@@ -2,12 +2,12 @@
 title: Animation
 type: entity
 tags: [genre, film, imdb]
-films_watched: 95
+films_watched: 96
 average_rating: 6.53
 ---
 # Animation
 
-**Filme:** 95 | **⌀ ⭐:** 6.53
+**Filme:** 96 | **⌀ ⭐:** 6.53
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|
