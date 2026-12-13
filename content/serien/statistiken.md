@@ -11,7 +11,7 @@ source: CSV-Export IMDb (Stand Apr 2026)
 ## Gesamt
 
 - **Serien gesamt:** 323 (266 Fernsehserien, 57 Miniserien)
-- **⌀ Bewertung:** 7.45 ★
+- **⌀ Bewertung:** 7.44 ★
 - **⌀ IMDb-Rating:** 7.78
 - **⌀ Laufzeit/Episode:** 59 min
 
@@ -22,8 +22,8 @@ source: CSV-Export IMDb (Stand Apr 2026)
 | ⭐10 | 3 |
 | ⭐9 | 40 |
 | ⭐8 | 112 |
-| ⭐7 | 125 |
-| ⭐6 | 32 |
+| ⭐7 | 124 |
+| ⭐6 | 33 |
 | ⭐5 | 8 |
 | ⭐4 | 3 |
 

@@ -3,11 +3,11 @@ title: Action
 type: entity
 tags: [genre, series, imdb]
 series_watched: 103
-average_rating: 7.31
+average_rating: 7.3
 ---
 # Action (Serien)
 
-**Serien:** 103 | **⌀ ⭐:** 7.31
+**Serien:** 103 | **⌀ ⭐:** 7.30
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

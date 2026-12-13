@@ -3,11 +3,11 @@ title: Thriller
 type: entity
 tags: [genre, series, imdb]
 series_watched: 121
-average_rating: 7.56
+average_rating: 7.55
 ---
 # Thriller (Serien)
 
-**Serien:** 121 | **⌀ ⭐:** 7.56
+**Serien:** 121 | **⌀ ⭐:** 7.55
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

@@ -3,11 +3,11 @@ title: Science-fiction
 type: entity
 tags: [genre, series, imdb]
 series_watched: 130
-average_rating: 7.33
+average_rating: 7.32
 ---
 # Science-fiction (Serien)
 
-**Serien:** 130 | **⌀ ⭐:** 7.33
+**Serien:** 130 | **⌀ ⭐:** 7.32
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

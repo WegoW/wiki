@@ -3,11 +3,11 @@ title: Fantasy
 type: entity
 tags: [genre, series, imdb]
 series_watched: 66
-average_rating: 7.3
+average_rating: 7.29
 ---
 # Fantasy (Serien)
 
-**Serien:** 66 | **⌀ ⭐:** 7.30
+**Serien:** 66 | **⌀ ⭐:** 7.29
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|
