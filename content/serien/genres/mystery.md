@@ -2,12 +2,12 @@
 title: Mystery
 type: entity
 tags: [genre, series, imdb]
-series_watched: 108
-average_rating: 7.58
+series_watched: 109
+average_rating: 7.59
 ---
 # Mystery (Serien)
 
-**Serien:** 108 | **⌀ ⭐:** 7.58
+**Serien:** 109 | **⌀ ⭐:** 7.59
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

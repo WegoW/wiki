@@ -2,12 +2,12 @@
 title: Komödie
 type: entity
 tags: [genre, series, imdb]
-series_watched: 101
-average_rating: 7.2
+series_watched: 102
+average_rating: 7.21
 ---
 # Komödie (Serien)
 
-**Serien:** 101 | **⌀ ⭐:** 7.20
+**Serien:** 102 | **⌀ ⭐:** 7.21
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

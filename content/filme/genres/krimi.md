@@ -2,12 +2,12 @@
 title: Krimi
 type: entity
 tags: [genre, film, imdb]
-films_watched: 1094
-average_rating: 6.35
+films_watched: 1095
+average_rating: 6.36
 ---
 # Krimi
 
-**Filme:** 1094 | **⌀ ⭐:** 6.35
+**Filme:** 1095 | **⌀ ⭐:** 6.36
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|

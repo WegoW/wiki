@@ -2,12 +2,12 @@
 title: Science-fiction
 type: entity
 tags: [genre, film, imdb]
-films_watched: 678
+films_watched: 679
 average_rating: 6.29
 ---
 # Science-fiction
 
-**Filme:** 678 | **⌀ ⭐:** 6.29
+**Filme:** 679 | **⌀ ⭐:** 6.29
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|
