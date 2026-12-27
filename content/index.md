@@ -72,7 +72,7 @@
 ### Sammlungen
 - [[queries/concert-collection|Konzertsammlung]] — Übersicht über besuchte Konzerte
 
-## Filme & Serien (4.048)
+## Filme & Serien (4.053)
 ### Konzert-Künstler mit Filmbeteiligung
 - [[konzerte/david-bowie|David Bowie]] — Merry Christmas Mr. Lawrence ⭐7, The Hunger ⭐6, Labyrinth ⭐7, The Prestige ⭐8
 - [[konzerte/prince|Prince]] — Purple Rain ⭐8, Under the Cherry Moon ⭐5, Graffiti Bridge ⭐6
@@ -97,7 +97,7 @@
 - [[filme/regisseure/clint-eastwood|Clint Eastwood]] — 23 Filme, Ø 6.96
 - [[filme/regisseure/danny-boyle|Danny Boyle]] — 11 Filme, Ø 6.64
 - [[filme/regisseure/david-cronenberg|David Cronenberg]] — 10 Filme, Ø 5.90
-- [[filme/regisseure/david-fincher|David Fincher]] — 12 Filme, Ø 7.17
+- [[filme/regisseure/david-fincher|David Fincher]] — 13 Filme, Ø 7.15
 - [[filme/regisseure/doug-liman|Doug Liman]] — 10 Filme, Ø 6.70
 - [[filme/regisseure/ethan-coen|Ethan Coen]] — 20 Filme, Ø 6.75
 - [[filme/regisseure/francis-ford-coppola|Francis Ford Coppola]] — 14 Filme, Ø 6.86
@@ -170,6 +170,7 @@
 
 
 
+
 ### Serien-Seiten
 - [[serien/top-10|Top 10 Serien]] — Meine persönliche Bestenliste
 - [[serien/statistiken|Serien-Statistiken]] — Übersicht, Verteilung, Top-Genres
@@ -196,12 +197,12 @@
 - [[serien/jahrzehnte/1980er|1980er]] — 9 Serien
 - [[serien/jahrzehnte/1990er|1990er]] — 16 Serien
 - [[serien/jahrzehnte/2000er|2000er]] — 40 Serien
-- [[serien/jahrzehnte/2010er|2010er]] — 100 Serien
-- [[serien/jahrzehnte/2020er|2020er]] — 156 Serien
+- [[serien/jahrzehnte/2010er|2010er]] — 102 Serien
+- [[serien/jahrzehnte/2020er|2020er]] — 158 Serien
 
 ### Genres & Auswertungen
 - [[concepts/film-genres|Meine Film-Genres]] — Sehgewohnheiten nach Genre, Ø-Bewertungen und Muster
-- [[queries/film-history|Meine Film- und Serien-History]] — 4.048 bewertete Titel auf IMDb mit Statistiken, Cross-Links und Trends
+- [[queries/film-history|Meine Film- und Serien-History]] — 4.053 bewertete Titel auf IMDb mit Statistiken, Cross-Links und Trends
 
 ## Hörbücher (122)
 > Nur Autoren mit mindestens 3 Hörbüchern in der Sammlung.

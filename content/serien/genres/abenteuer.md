@@ -2,12 +2,12 @@
 title: Abenteuer
 type: entity
 tags: [genre, series, imdb]
-series_watched: 90
-average_rating: 7.34
+series_watched: 91
+average_rating: 7.35
 ---
 # Abenteuer (Serien)
 
-**Serien:** 90 | **⌀ ⭐:** 7.34
+**Serien:** 91 | **⌀ ⭐:** 7.35
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

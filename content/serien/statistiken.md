@@ -10,8 +10,8 @@ source: CSV-Export IMDb (Stand Apr 2026)
 
 ## Gesamt
 
-- **Serien gesamt:** 325 (268 Fernsehserien, 57 Miniserien)
-- **⌀ Bewertung:** 7.44 ★
+- **Serien gesamt:** 329 (272 Fernsehserien, 57 Miniserien)
+- **⌀ Bewertung:** 7.43 ★
 - **⌀ IMDb-Rating:** 7.78
 - **⌀ Laufzeit/Episode:** 59 min
 
@@ -21,9 +21,9 @@ source: CSV-Export IMDb (Stand Apr 2026)
 |---|--------|
 | ⭐10 | 3 |
 | ⭐9 | 40 |
-| ⭐8 | 113 |
-| ⭐7 | 124 |
-| ⭐6 | 34 |
+| ⭐8 | 114 |
+| ⭐7 | 126 |
+| ⭐6 | 35 |
 | ⭐5 | 8 |
 | ⭐4 | 3 |
 
@@ -36,8 +36,8 @@ source: CSV-Export IMDb (Stand Apr 2026)
 | [[serien/jahrzehnte/1980er|1980er]] | 9 |
 | [[serien/jahrzehnte/1990er|1990er]] | 16 |
 | [[serien/jahrzehnte/2000er|2000er]] | 40 |
-| [[serien/jahrzehnte/2010er|2010er]] | 100 |
-| [[serien/jahrzehnte/2020er|2020er]] | 156 |
+| [[serien/jahrzehnte/2010er|2010er]] | 102 |
+| [[serien/jahrzehnte/2020er|2020er]] | 158 |
 
 ## Top-Jahrgänge
 
@@ -53,14 +53,14 @@ source: CSV-Export IMDb (Stand Apr 2026)
 
 | Genre | Serien |
 |-------|-------|
-| [[serien/genres/drama|Drama]] | 248 |
+| [[serien/genres/drama|Drama]] | 251 |
 | [[serien/genres/science-fiction|Science-fiction]] | 130 |
 | [[serien/genres/thriller|Thriller]] | 121 |
 | [[serien/genres/mystery|Mystery]] | 109 |
-| [[serien/genres/action|Action]] | 103 |
-| [[serien/genres/komoedie|Komödie]] | 102 |
-| [[serien/genres/krimi|Krimi]] | 92 |
-| [[serien/genres/abenteuer|Abenteuer]] | 90 |
+| [[serien/genres/action|Action]] | 104 |
+| [[serien/genres/komoedie|Komödie]] | 104 |
+| [[serien/genres/krimi|Krimi]] | 94 |
+| [[serien/genres/abenteuer|Abenteuer]] | 91 |
 | [[serien/genres/fantasy|Fantasy]] | 66 |
 | [[serien/genres/liebesfilm|Liebesfilm]] | 18 |
 

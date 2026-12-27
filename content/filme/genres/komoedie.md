@@ -2,12 +2,12 @@
 title: Komödie
 type: entity
 tags: [genre, film, imdb]
-films_watched: 1263
+films_watched: 1264
 average_rating: 6.19
 ---
 # Komödie
 
-**Filme:** 1263 | **⌀ ⭐:** 6.19
+**Filme:** 1264 | **⌀ ⭐:** 6.19
 
 | # | Film | Jahr | ⭐ |
 |---|------|------|-----|

@@ -1,7 +1,7 @@
 ---
 title: Meine Film- und Serien-History
 created: 2026-04-30
-updated: 2026-12-20
+updated: 2026-12-27
 type: query
 tags: [film, series, personal, culture]
 source: CSV-Export IMDb (Stand Dez 2026)
@@ -10,15 +10,15 @@ source: CSV-Export IMDb (Stand Dez 2026)
 # Meine Film- und Serien-History
 
 > Komplette Übersicht über meine bewerteten Filme und Serien auf IMDb.
-> Datenbasis: 4.048 bewertete Titel (CSV-Export)
+> Datenbasis: 4.053 bewertete Titel (CSV-Export)
 
 ## Auf einen Blick
 
 || Kennzahl | Wert |
 ||----------|------|
-|| **Titel gesamt** | 4.048 |
-|| **Filme** | 3.623 |
-|| **Serien (inkl. Miniserien)** | 325 |
+|| **Titel gesamt** | 4.053 |
+|| **Filme** | 3.624 |
+|| **Serien (inkl. Miniserien)** | 329 |
 || **Sonstige** (Fernsehfilme, Kurzfilme, etc.) | 99 |
 | **Ø-Bewertung** | ⭐ 6,41 |
 | **Spannweite** | 1922 – 2026 (95 Jahrgänge) |
@@ -142,4 +142,4 @@ Folgende Künstler, die ich live gesehen habe, tauchen auch in meiner IMDb-Histo
 
 ---
 
-*Zuletzt aktualisiert: 2026-12-20*
+*Zuletzt aktualisiert: 2026-12-27*

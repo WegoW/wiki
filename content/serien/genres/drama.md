@@ -2,12 +2,12 @@
 title: Drama
 type: entity
 tags: [genre, series, imdb]
-series_watched: 248
+series_watched: 251
 average_rating: 7.53
 ---
 # Drama (Serien)
 
-**Serien:** 248 | **⌀ ⭐:** 7.53
+**Serien:** 251 | **⌀ ⭐:** 7.53
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|

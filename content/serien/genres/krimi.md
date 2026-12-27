@@ -2,12 +2,12 @@
 title: Krimi
 type: entity
 tags: [genre, series, imdb]
-series_watched: 92
-average_rating: 7.83
+series_watched: 94
+average_rating: 7.8
 ---
 # Krimi (Serien)
 
-**Serien:** 92 | **⌀ ⭐:** 7.83
+**Serien:** 94 | **⌀ ⭐:** 7.80
 
 | # | Serie | Jahr | ⭐ |
 |---|-------|------|-----|
